@@ -1,3 +1,5 @@
+> **Superseded at the freeze (Tue 27 Oct 2026, 18:00 UTC)** by the storm plan: [STP-KAS/tn10-storm-2026-10-29 · plan/PLAN.md](https://github.com/STP-KAS/tn10-storm-2026-10-29/blob/main/plan/PLAN.md). Rates, steps, families, log headers and the `submit.jsonl` fields below describe the earlier design and are kept as history only. Where they differ, the storm plan wins.
+
 # Plan
 
 Several senders spend one covenant state output at the same time. Only one spend can win each hop. The next hop spends the output that winner created. The phase measures four things, per minute:
